@@ -1,5 +1,13 @@
 # Histórico de versões — Observatório de Consumo
 
+## v1.2 — 2026-11-28
+
+- Pulso do Consumo no resumo do Painel geral: gráfico interativo por toque, arraste, cursor e controle de teclado; períodos de 7, 15, 30, 60 e 90 dias.
+- Indicadores de alta, queda e estabilidade clicáveis; cálculo conservador pelo mesmo cadastro de produto e loja em datas distintas, com média ponderada intradia e média simples entre produtos. Estabilidade: módulo inferior a 0,5%; amostra variável por data. Não é índice de inflação.
+- Radar de oportunidades compara últimos preços por produto e loja dentro do período, com datas explícitas; economia potencial é a soma das diferenças de uma unidade por produto, não previsão mensal.
+- Fundo 3D em todas as telas, animado e sensível ao ponteiro/toque e à tendência geral, respeitando movimento reduzido; cards com iluminação e profundidade.
+- Preservadas as abas, os medidores v1.1 e a base de dados. Cache v1.2.
+
 ## v1.1 — 2026-11-28
 
 - Nova aba Armazenamento, com instrumentos analógicos independentes, moldura cromada 3D, retroiluminação e mostradores verde-claro.
