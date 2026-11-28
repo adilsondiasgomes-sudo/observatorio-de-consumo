@@ -1,5 +1,12 @@
 # Histórico de versões — Observatório de Consumo
 
+## v1.4 — 2026-11-28
+
+- Superfícies das tabelas de detalhes, produtos e histórico com vidro de alta transparência, sem desfoque intenso, permitindo visualizar as ondas animadas do fundo.
+- Cabeçalhos translúcidos, linhas transparentes, divisórias discretas e destaque de interação; pesquisa de detalhes e produtos com transparência coerente.
+- Contraste de leitura preservado; alternativa opaca para preferência por transparência reduzida. Pulso do Consumo, medidores e demais funcionalidades preservados.
+- Cache v1.4. Sem alteração dos dados ou do Supabase.
+
 ## v1.3 — 2026-11-28
 
 - Pulso do Consumo inicia em Todo o período, desde o primeiro registro válido até hoje; filtros de 90, 60, 30, 15 e 7 dias restringem o histórico. Período consultado e quantidade de registros explicitados. Sem comparações válidas, mantém indicação de amostra insuficiente.
