@@ -1,6 +1,14 @@
 # Histórico de versões — Observatório de Consumo
 
-## 1.0.0 — 2026-11-28
+## v1.1 — 2026-11-28
+
+- Nova aba Armazenamento, com instrumentos analógicos independentes, moldura cromada 3D, retroiluminação e mostradores verde-claro.
+- Consulta autenticada ao Supabase com função SECURITY INVOKER e RLS preservada; nenhuma credencial privilegiada no navegador.
+- Banco de dados: tamanho atual do projeto; arquivos: soma dos cupons da conta autenticada; limites de referência do plano gratuito (500 MB e 1 GB). Não corresponde à média faturável.
+- Fundo do painel geral com iluminação dinâmica, profundidade e respeito à preferência por movimento reduzido; medidores fora da tela inicial.
+- Versionamento simplificado e cache v1.1.
+
+## v1.0 (publicada originalmente como v1.0.0) — 2026-11-28
 
 Primeira versão formalmente numerada. Esta versão consolida o estado atual do aplicativo; não implica que esta tenha sido a primeira publicação do projeto.
 
@@ -19,10 +27,7 @@ Primeira versão formalmente numerada. Esta versão consolida o estado atual do 
 
 ## Convenção de versionamento
 
-Adota-se o formato MAJOR.MINOR.PATCH (versionamento semântico):
-- PATCH: correções compatíveis, sem novas funcionalidades (1.0.1).
-- MINOR: novas funcionalidades compatíveis ou melhorias relevantes (1.1.0).
-- MAJOR: mudanças incompatíveis que exigem adaptação (2.0.0).
+Adota-se a sequência progressiva v1.0, v1.1, ..., v1.9, v2.0, v2.1, independentemente do tipo de mudança. Ao atingir .9, incrementa-se o número antes do ponto e reinicia-se o segundo em zero.
 
 Em cada publicação, atualizar a identificação visível na interface, o cache em sw.js e este histórico no mesmo commit. Registrar data, mudanças, correções, compatibilidade e eventuais procedimentos de migração. Conferir a publicação no GitHub Pages antes de considerar a versão disponível. O histórico anterior permanece nos commits do GitHub; não atribuir números retroativos sem evidências.
 
