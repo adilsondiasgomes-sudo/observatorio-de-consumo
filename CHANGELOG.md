@@ -1,5 +1,12 @@
 # Histórico de versões — Observatório de Consumo
 
+## v1.5 — 2026-11-28
+
+- Vidro de alta transparência estendido aos cards do Painel geral, economia potencial, radar, lojas, produtos, notas e importação, painéis de gráficos, filtros e demais superfícies de trabalho.
+- Fundo dinâmico visível por trás dos dados, sem desfoque intenso; contornos luminosos e contraste preservados. Pulso e faixa de comparação mantêm tonalidade escura com transparência moderada; instrumentos de armazenamento preservam seu acabamento aprovado.
+- Campos, controles secundários e listas com transparência coerente. Alternativa opaca para preferência por transparência reduzida.
+- Cache v1.5. Nenhuma alteração de dados, cálculos ou integração Supabase.
+
 ## v1.4 — 2026-11-28
 
 - Superfícies das tabelas de detalhes, produtos e histórico com vidro de alta transparência, sem desfoque intenso, permitindo visualizar as ondas animadas do fundo.
