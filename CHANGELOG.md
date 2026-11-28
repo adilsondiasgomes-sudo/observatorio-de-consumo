@@ -1,5 +1,11 @@
 # Histórico de versões — Observatório de Consumo
 
+## v1.3 — 2026-11-28
+
+- Pulso do Consumo inicia em Todo o período, desde o primeiro registro válido até hoje; filtros de 90, 60, 30, 15 e 7 dias restringem o histórico. Período consultado e quantidade de registros explicitados. Sem comparações válidas, mantém indicação de amostra insuficiente.
+- Cabeçalho unificado com status de sincronização, título e subabas na mesma faixa em telas largas; espaçamentos e cards do resumo compactados, preservando áreas de toque em telas móveis.
+- Cache v1.3. Sem alteração da base de compras, da consulta de armazenamento ou dos critérios de comparação.
+
 ## v1.2 — 2026-11-28
 
 - Pulso do Consumo no resumo do Painel geral: gráfico interativo por toque, arraste, cursor e controle de teclado; períodos de 7, 15, 30, 60 e 90 dias.
